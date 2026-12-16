@@ -1,0 +1,5 @@
+.nightlink-test-*/
+credential.xml
+reconnect.log*
+last-attempt.txt
+last-rejection.txt
